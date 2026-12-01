@@ -1,26 +1,13 @@
-/* =========================================================
-   DADOS DO PORTFÓLIO
-   ---------------------------------------------------------
-   Todo o conteúdo pessoal fica centralizado aqui.
-   Para personalizar o site, edite apenas este arquivo —
-   os componentes recebem esses dados por props/import.
-   ========================================================= */
-
 export const perfil = {
-  nome: 'Davio L. P. Junior',
+  nome: 'Roger dos Santos Torres',
   funcao: 'Estudante de Desenvolvimento Web em formação',
-  // Caminho da foto. Coloque a sua imagem na pasta "public/"
-  // e atualize o caminho abaixo (ex.: '/minha-foto.jpg').
-  foto: '/foto-perfil.svg',
+  foto: '/foto-portf.png.jpg',
   saudacao: 'Olá, eu sou',
   descricao:
     'Estudante de desenvolvimento web apaixonado por transformar ideias em interfaces claras e funcionais. Estou aprendendo React, JavaScript e boas práticas de CSS, com o objetivo de virar um desenvolvedor front-end.',
   local: 'São José do Rio Preto',
   disponivel: true,
 }
-
-// Cada grupo reúne tecnologias por área.
-// "nivel" é opcional e vai de 0 a 100 — usado na barra de progresso.
 export const habilidades = [
   {
     categoria: 'Front-end',
@@ -145,7 +132,7 @@ export const contato = {
   chamada: 'Vamos conversar',
   texto:
     'Estou aberto(a) a oportunidades de estágio, projetos em equipe ou qualquer conversa sobre desenvolvimento. Me mande uma mensagem — respondo rápido.',
-  email: 'daviorjunior302010@gmail.com',
+  email: 'rogerdossantostorres@gmail.com',
   links: [
     { rotulo: 'GitHub', url: 'https://github.com/seu-usuario', icone: '↗' },
     { rotulo: 'LinkedIn', url: 'https://linkedin.com/in/seu-usuario', icone: '↗' },
